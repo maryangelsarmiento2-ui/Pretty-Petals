@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blooms | Flower Shop</title>
+<style>
+:root{--pink:#d99aa7;--dark:#985568;--cream:#fffaf5;--green:#667b62;--ink:#514342}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+header{position:sticky;top:0;z-index:5;background:#fffaf5f5;border-bottom:1px solid #eadbd6;padding:13px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
+.logo{font-size:1.8rem;color:var(--dark);font-weight:bold;letter-spacing:1px}nav{display:flex;gap:22px;flex-wrap:wrap}nav a{font: bold .95rem Arial,sans-serif;color:var(--ink);text-decoration:none}nav a:hover{color:var(--dark)}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(#fffaf58a,#fffaf5d9),url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1800&q=85') center 48%/cover}
+.hero h1{font-size:clamp(2.6rem,7vw,4.5rem);color:var(--dark);margin:0}.hero p{max-width:620px;margin:10px auto 24px;font-size:1.1rem}
+.button{display:inline-block;background:var(--dark);color:white;padding:11px 23px;border:0;border-radius:24px;text-decoration:none;cursor:pointer;font-size:1rem}
+section{padding:60px 7%;scroll-margin-top:80px}.title{text-align:center;color:var(--dark);font-size:2.2rem;margin:0 0 8px}.intro{text-align:center;max-width:680px;margin:0 auto 28px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;max-width:1050px;margin:28px auto 0}
+.product{background:white;border-radius:15px;overflow:hidden;text-align:center;box-shadow:0 5px 18px #5b393914;padding-bottom:18px}
+.product img{display:block;width:100%;height:230px;object-fit:cover}.product h3{color:var(--dark);margin:14px 8px 2px}.price{font:bold 1rem Arial,sans-serif;margin:3px}.rating{color:#a97837;margin:3px}
+.story,.contact{background:#f7eeea;text-align:center}.story p{max-width:760px;margin:12px auto}
+.track-card{max-width:650px;margin:25px auto 0;padding:27px;background:white;border-radius:15px;box-shadow:0 5px 18px #5b393914}
+label{display:block;font:bold .95rem Arial,sans-serif;margin:0 0 7px}input{width:100%;padding:13px;border:1px solid #d9c5c2;border-radius:8px;font-size:1rem;margin-bottom:14px}
+#tracking-result{display:none;margin-top:18px;padding:15px;background:#fff4f1;border-radius:9px}#tracking-result h3{color:var(--dark);margin:0 0 5px}
+.contact p{margin:5px 0}footer{background:var(--green);color:white;text-align:center;padding:22px 15px;font: .9rem Arial,sans-serif}
+@media(max-width:520px){header{justify-content:center}nav{justify-content:center;gap:15px}.hero{padding:65px 18px}section{padding:48px 6%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Blooms</div>
+  <nav aria-label="Main navigation">
+    <a href="#shop">Shop</a>
+    <a href="#story">Our Story</a>
+    <a href="#track-order">Track Order</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" id="home">
+    <h1>Flowers for Every Feeling</h1>
+    <p>Thoughtfully arranged blooms to make ordinary days feel a little more special.</p>
+    <a class="button" href="#shop">Explore Our Flowers</a>
+  </section>
+
+  <section id="shop">
+    <h2 class="title">Our Flower Shop</h2>
+    <p class="intro">A little collection of cheerful bouquets, made to brighten someone's day.</p>
+    <div class="products">
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?auto=format&fit=crop&w=900&q=85" alt="Natural pink and white flower bouquet">
+        <h3>Sweet Blossoms</h3><p class="price">₱350</p><p class="rating">★★★★★ 4.9/5</p>
+      </article>
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1494972308805-463bc619d34e?auto=format&fit=crop&w=900&q=85" alt="Colorful fresh flower arrangement">
+        <h3>Colorful Moments</h3><p class="price">₱500</p><p class="rating">★★★★★ 4.8/5</p>
+      </article>
+      <article class="product">
+        <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85" alt="Elegant bouquet of fresh roses">
+        <h3>Classic Romance</h3><p class="price">₱650</p><p class="rating">★★★★★ 5.0/5</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="story" id="story">
+    <h2 class="title">Our Story</h2>
+    <p>At Blooms, we believe flowers have a lovely way of expressing what words sometimes cannot. Our little flower shop project celebrates thoughtful gestures, meaningful moments, and the simple happiness that fresh flowers can bring.</p>
+    <p>Every arrangement in our collection is imagined with care, color, and a touch of creativity.</p>
+  </section>
+
+  <section id="track-order">
+    <h2 class="title">Track Your Order</h2>
+    <p class="intro">Enter a sample order number below to see a demonstration of order tracking.</p>
+    <div class="track-card">
+      <form id="track-form">
+        <label for="order-number">Order number</label>
+        <input id="order-number" type="text" placeholder="Example: BLOOM123" required>
+        <button class="button" type="submit">Track Order</button>
+      </form>
+      <div id="tracking-result" role="status" aria-live="polite"></div>
+      <p style="font-size:.85rem;color:#786d69;margin:15px 0 0">Demo feature for a school project. It does not connect to real orders.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="title">Contact Us</h2>
+    <p><strong>Address:</strong> Barangay Calindagan, Dumaguete City, Philippines</p>
+    <p><strong>Phone:</strong> 09759840340</p>
+    <p><strong>Email:</strong> maryangelsarmiento2@gmail.com</p>
+  </section>
+</main>
+<footer>
+  <p>© 2026 Blooms Flower Shop</p>
+  <p>School project only — not for real transactions.</p>
+</footer>
+<script>
+document.getElementById('track-form').addEventListener('submit',function(event){
+  event.preventDefault();
+  const number=document.getElementById('order-number').value.trim();
+  const result=document.getElementById('tracking-result');
+  if(!number){result.style.display='block';result.textContent='Please enter an order number.';return;}
+  result.style.display='block';
+  result.innerHTML='<h3>Sample order received</h3><p>Order number: <strong></strong></p><p>Status: <strong>Preparing your blooms 🌷</strong></p><p>This is a sample tracking result for the school project.</p>';
+  result.querySelector('p strong').textContent=number;
+});
+</script>
+</body>
+</html>
